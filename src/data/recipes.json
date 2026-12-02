@@ -1,0 +1,1030 @@
+[
+  {
+    "id": 1,
+    "title": "Ayam Balado",
+    "category": "Ayam",
+    "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 35,
+    "difficulty": "Sedang",
+    "servings": 4,
+    "description": "Potongan ayam goreng renyah yang dimasak dengan sambal balado merah segar yang gurih pedas nikmat.",
+    "ingredients": ["ayam", "cabai", "bawang merah", "bawang putih", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "500 gram daging ayam, potong 8 bagian",
+      "10 buah cabai merah keriting",
+      "6 siung bawang merah",
+      "3 siung bawang putih",
+      "1 buah tomat merah matang",
+      "1 sendok teh garam",
+      "Minyak goreng secukupnya"
+    ],
+    "steps": [
+      "Cuci bersih potongan ayam, lumuri sedikit garam dan perasan jeruk nipis.",
+      "Goreng ayam dalam minyak panas hingga kecokelatan dan matang sempurna, lalu tiriskan.",
+      "Haluskan cabai, bawang merah, bawang putih, dan tomat kasar saja.",
+      "Panaskan sedikit minyak sisa menggoreng ayam, tumis bumbu balado hingga harum dan matang.",
+      "Masukkan ayam goreng ke dalam wajan bumbu, aduk rata hingga seluruh ayam terbalut sambal balado dan bumbu meresap."
+    ],
+    "source": "Resep Rumahan Tradisional"
+  },
+  {
+    "id": 2,
+    "title": "Ayam Kecap Manis Gurih",
+    "category": "Ayam",
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 30,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Ayam dengan bumbu kecap manis pekat, aroma bawang bombay dan lada yang menggugah selera keluarga.",
+    "ingredients": ["ayam", "kecap", "bawang merah", "bawang putih", "bawang bombay", "cabai", "merica", "minyak"],
+    "ingredientDetails": [
+      "500 gram ayam potong",
+      "4 sendok makan kecap manis",
+      "4 siung bawang merah iris",
+      "3 siung bawang putih cincang",
+      "1/2 buah bawang bombay iris",
+      "3 buah cabai merah iris serong",
+      "1/2 sendok teh merica bubuk",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Goreng ayam setengah matang untuk mengunci saripatinya.",
+      "Tumis bawang putih, bawang merah, dan bawang bombay hingga layu dan wangi.",
+      "Masukkan cabai dan ayam goreng, aduk sebentar.",
+      "Tuangkan kecap manis, sedikit air, garam, dan merica bubuk.",
+      "Masak dengan api sedang hingga kuah kecap mengental dan meresap ke dalam daging ayam."
+    ],
+    "source": "Resep Nusantara Harian"
+  },
+  {
+    "id": 3,
+    "title": "Ayam Goreng Lengkuas Gurih",
+    "category": "Ayam",
+    "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 45,
+    "difficulty": "Sedang",
+    "servings": 4,
+    "description": "Ayam goreng bumbu kuning dengan serundeng parutan lengkuas yang renyah dan harum aromatik.",
+    "ingredients": ["ayam", "lengkuas", "bawang putih", "bawang merah", "kunyit", "ketumbar", "garam", "minyak"],
+    "ingredientDetails": [
+      "1 ekor ayam potong (sekitar 800 gr)",
+      "150 gram lengkuas muda parut",
+      "5 siung bawang putih",
+      "6 butir bawang merah",
+      "2 ruas kunyit bakar",
+      "1 sendok makan ketumbar",
+      "1 sendok teh garam",
+      "Minyak untuk menggoreng"
+    ],
+    "steps": [
+      "Haluskan bawang merah, bawang putih, kunyit, ketumbar, dan garam.",
+      "Campurkan bumbu halus dan parutan lengkuas dengan potongan ayam di wajan.",
+      "Tambahkan sedikit air, ungkep ayam dengan api kecil hingga air menyusut dan bumbu meresap.",
+      "Angkat ayam, lalu goreng ayam dalam minyak panas hingga berwarna cokelat keemasan.",
+      "Goreng sisa parutan lengkuas berbumbu hingga renyah keemasan sebagai taburan."
+    ],
+    "source": "Dapur Tradisional Minang"
+  },
+  {
+    "id": 4,
+    "title": "Ayam Rica-Rica Pedas",
+    "category": "Ayam",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 40,
+    "difficulty": "Sedang",
+    "servings": 4,
+    "description": "Masakan khas Manado bercita rasa pedas menyengat dengan aroma daun jeruk dan serai yang segar.",
+    "ingredients": ["ayam", "cabai", "bawang merah", "bawang putih", "tomat", "serai", "daun jeruk", "jahe", "minyak"],
+    "ingredientDetails": [
+      "500 gram ayam potong kecil",
+      "15 buah cabai rawit merah",
+      "6 buah cabai merah keriting",
+      "7 butir bawang merah",
+      "4 siung bawang putih",
+      "1 batang serai memarkan",
+      "4 lembar daun jeruk",
+      "2 cm jahe cincang",
+      "3 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Goreng ayam sebentar hingga bagian luarnya kesat, tiriskan.",
+      "Tumbuk kasar cabai, bawang merah, bawang putih, dan jahe.",
+      "Tumis bumbu kasar bersama serai dan daun jeruk sampai harum semerbak.",
+      "Masukkan ayam, tambahkan garam dan sedikit air kaldu.",
+      "Masak sampai bumbu merica rica meresap dan kuah mengering berminyak pedas."
+    ],
+    "source": "Kuliner Khas Manado"
+  },
+  {
+    "id": 5,
+    "title": "Ikan Balado Merah",
+    "category": "Ikan",
+    "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 30,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Ikan goreng garing disiram bumbu sambal balado segar yang renyah di luar dan lembut di dalam.",
+    "ingredients": ["ikan", "cabai", "bawang merah", "bawang putih", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "500 gram ikan kembung atau nila segar",
+      "10 buah cabai merah",
+      "5 butir bawang merah",
+      "3 siung bawang putih",
+      "1 buah tomat iris",
+      "1 sendok teh garam",
+      "Minyak goreng secukupnya"
+    ],
+    "steps": [
+      "Bersihkan ikan, kerat-kerat badannya, lumuri garam dan jeruk nipis selama 10 menit.",
+      "Goreng ikan dalam minyak panas banyak hingga matang dan berkulit garing, tiriskan.",
+      "Ulek kasar cabai, bawang merah, bawang putih, dan tomat.",
+      "Tumis sambal dengan sedikit minyak hingga matang tidak langu.",
+      "Siramkan bumbu sambal balado panas di atas ikan goreng."
+    ],
+    "source": "Resep Padang Sederhana"
+  },
+  {
+    "id": 6,
+    "title": "Pesmol Ikan Kembung Bumbu Kuning",
+    "category": "Ikan",
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 35,
+    "difficulty": "Sedang",
+    "servings": 3,
+    "description": "Ikan goreng berbalut bumbu kuning kental khas Sunda dengan sentuhan rasa asam gurih dan cabai rawit utuh.",
+    "ingredients": ["ikan", "kunyit", "bawang merah", "bawang putih", "cabai", "tomat", "daun jeruk", "serai", "minyak"],
+    "ingredientDetails": [
+      "500 gram ikan kembung segar",
+      "3 cm kunyit bakar",
+      "6 butir bawang merah",
+      "3 siung bawang putih",
+      "8 buah cabai rawit merah utuh",
+      "1 buah tomat potong dadu",
+      "3 lembar daun jeruk",
+      "1 batang serai",
+      "Minyak goreng"
+    ],
+    "steps": [
+      "Bumbui ikan dengan garam lalu goreng sampai garing dan tiriskan.",
+      "Haluskan bawang merah, bawang putih, dan kunyit.",
+      "Tumis bumbu halus bersama daun jeruk dan serai hingga harum matang.",
+      "Tambahkan air secukupnya, tomat, dan cabai rawit utuh. Beri garam dan gula.",
+      "Masukkan ikan goreng, masak sebentar hingga kuah pesmol meresap dan mengental."
+    ],
+    "source": "Masakan Tradisional Sunda"
+  },
+  {
+    "id": 7,
+    "title": "Ikan Goreng Sambal Dabu-Dabu",
+    "category": "Ikan",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 25,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Ikan goreng gurih renyah disajikan dengan potongan sambal dabu-dabu mentah yang disiram minyak panas.",
+    "ingredients": ["ikan", "cabai", "bawang merah", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "2 ekor ikan nila atau kembung",
+      "10 buah cabai rawit merah campur hijau potong kecil",
+      "5 siung bawang merah iris",
+      "2 buah tomat merah dan hijau potong dadu",
+      "1 sendok teh garam",
+      "3 sendok makan minyak goreng panas"
+    ],
+    "steps": [
+      "Goreng ikan berbumbu garam hingga matang dan kering di kedua sisi.",
+      "Dalam mangkuk, campurkan irisan cabai rawit, bawang merah, potongan tomat, dan garam.",
+      "Panaskan 3 sendok makan minyak goreng hingga benar-benar panas.",
+      "Siram minyak panas ke dalam mangkuk sambal, aduk cepat hingga aromanya keluar.",
+      "Sajikan ikan goreng dengan siraman sambal dabu-dabu segar di atasnya."
+    ],
+    "source": "Kuliner Pesisir Sulawesi"
+  },
+  {
+    "id": 8,
+    "title": "Sup Ikan Kuah Bening Segar",
+    "category": "Ikan",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 25,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Sup ikan berkuah bening kaya rempah jahe, serai, dan tomat hijau yang menyegarkan tanpa amis.",
+    "ingredients": ["ikan", "tomat", "bawang putih", "bawang merah", "jahe", "serai", "daun bawang", "garam"],
+    "ingredientDetails": [
+      "400 gram ikan kakap fillet atau kembung",
+      "2 buah tomat hijau potong-potong",
+      "3 siung bawang putih geprek",
+      "4 butir bawang merah iris",
+      "3 cm jahe iris tipis",
+      "1 batang serai memarkan",
+      "1 batang daun bawang iris",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Didihkan 800 ml air dalam panci bersama jahe, serai, bawang merah, dan bawang putih.",
+      "Setelah mendidih dan wangi, masukkan potongan ikan.",
+      "Masak dengan api sedang selama 7 menit hingga ikan matang lembut.",
+      "Tambahkan tomat hijau, daun bawang, garam, dan merica bubuk.",
+      "Koreksi rasa lalu angkat saat kuah masih segar dan hangat."
+    ],
+    "source": "Dapur Sehat Nusantara"
+  },
+  {
+    "id": 9,
+    "title": "Nasi Goreng Telur Spesial",
+    "category": "Nasi",
+    "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 15,
+    "difficulty": "Mudah",
+    "servings": 2,
+    "description": "Nasi goreng praktis rumahan dengan orak-arik telur gurih, bumbu bawang, dan aroma harum kecap manis wajan panas.",
+    "ingredients": ["nasi", "telur", "bawang merah", "bawang putih", "kecap", "cabai", "garam", "minyak"],
+    "ingredientDetails": [
+      "2 piring nasi putih dingin (pera)",
+      "2 butir telur ayam",
+      "4 butir bawang merah cincang",
+      "2 siung bawang putih cincang",
+      "2 sendok makan kecap manis",
+      "3 buah cabai rawit iris (opsional)",
+      "1/2 sendok teh garam",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Panaskan minyak di wajan, masukkan telur lalu buat orak-arik setengah matang, pinggirkan.",
+      "Masukkan bawang putih dan bawang merah cincang, tumis hingga harum kecokelatan.",
+      "Masukkan nasi putih dingin, aduk cepat dengan api besar agar tidak menggumpal.",
+      "Tuangkan kecap manis, garam, dan irisan cabai, aduk terus hingga bumbu merata ke setiap butir nasi.",
+      "Angkat dan sajikan selagi panas dengan aroma smokey wajan yang sedap."
+    ],
+    "source": "Resep Sahabat Dapur"
+  },
+  {
+    "id": 10,
+    "title": "Nasi Goreng Ayam Suwir",
+    "category": "Nasi",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 2,
+    "description": "Nasi goreng kaya protein dengan suwiran ayam gurih, telur kocok, dan bumbu rempah sederhana.",
+    "ingredients": ["nasi", "ayam", "telur", "bawang merah", "bawang putih", "kecap", "daun bawang", "minyak"],
+    "ingredientDetails": [
+      "2 piring nasi putih",
+      "100 gram daging ayam suwir matang",
+      "1 butir telur ayam",
+      "3 butir bawang merah",
+      "2 siung bawang putih",
+      "2 sendok makan kecap manis",
+      "1 batang daun bawang iris",
+      "2 sendok makan minyak"
+    ],
+    "steps": [
+      "Tumis bumbu halus bawang merah dan bawang putih hingga wangi.",
+      "Pecahkan telur, orak-arik hingga berbutir.",
+      "Masukkan suwiran daging ayam dan daun bawang, aduk rata.",
+      "Tambahkan nasi putih dan kecap manis, besarkan api wajan.",
+      "Aduk cepat selama 3-4 menit sampai bumbu meresap sempurna dan nasi berbutir lepas."
+    ],
+    "source": "Kuliner Malam Gerobak"
+  },
+  {
+    "id": 11,
+    "title": "Nasi Goreng Kampung Terasi",
+    "category": "Nasi",
+    "image": "https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 15,
+    "difficulty": "Mudah",
+    "servings": 2,
+    "description": "Nasi goreng tradisional tanpa kecap dengan ulekan cabai, bawang merah gurih, dan telur mata sapi.",
+    "ingredients": ["nasi", "telur", "bawang merah", "bawang putih", "cabai", "garam", "minyak"],
+    "ingredientDetails": [
+      "2 piring nasi putih dingin",
+      "2 butir telur ayam (1 orak-arik, 1 ceplok)",
+      "5 butir bawang merah",
+      "2 siung bawang putih",
+      "5 buah cabai rawit merah",
+      "1 sendok teh garam",
+      "2 sendok makan minyak"
+    ],
+    "steps": [
+      "Ulek kasar bawang merah, bawang putih, cabai, dan garam.",
+      "Tumis bumbu ulek dalam wajan hingga harum matang.",
+      "Masukkan 1 butir telur, orak-arik bersama bumbu.",
+      "Masukkan nasi putih, aduk hingga tercampur rata dan berwarna kemerahan cerah.",
+      "Goreng telur ceplok sebagai lauk pendamping di atas nasi goreng kampung."
+    ],
+    "source": "Resep Nenek Moyang"
+  },
+  {
+    "id": 12,
+    "title": "Telur Balado Padang",
+    "category": "Telur",
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Telur rebus yang digoreng hingga berkulit renyah lalu dibalut sambal balado merah segar yang berminyak nikmat.",
+    "ingredients": ["telur", "cabai", "bawang merah", "bawang putih", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "5 butir telur ayam rebus, kupas",
+      "10 buah cabai merah keriting",
+      "5 butir bawang merah",
+      "2 siung bawang putih",
+      "1 buah tomat",
+      "1/2 sendok teh garam",
+      "Minyak untuk menggoreng"
+    ],
+    "steps": [
+      "Goreng telur rebus dalam minyak panas hingga permukaannya berkulit keemasan dan keriput garing, angkat.",
+      "Tumbuk kasar cabai merah, bawang merah, bawang putih, dan tomat.",
+      "Tumis sambal balado dalam wajan dengan api sedang hingga harum matang dan tercium wangi cabai matang.",
+      "Bumbui dengan garam dan sedikit gula pasir.",
+      "Masukkan telur goreng, aduk perlahan agar bumbu balado menyelimuti setiap butir telur."
+    ],
+    "source": "Rumah Makan Padang Asli"
+  },
+  {
+    "id": 13,
+    "title": "Telur Dadar Padang Tebal Gurih",
+    "category": "Telur",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 15,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Telur dadar tebal montok dengan campuran irisan daun bawang, cabai merah, dan bumbu rempah wangi khas Minang.",
+    "ingredients": ["telur", "daun bawang", "cabai", "bawang merah", "bawang putih", "garam", "minyak"],
+    "ingredientDetails": [
+      "4 butir telur ayam / bebek",
+      "2 batang daun bawang iris tebal",
+      "4 buah cabai merah iris tipis",
+      "3 butir bawang merah iris halus",
+      "1 siung bawang putih cincang",
+      "1/2 sendok teh garam",
+      "Minyak goreng agak banyak"
+    ],
+    "steps": [
+      "Kocok telur bersama irisan daun bawang, cabai merah, bawang merah, bawang putih, dan garam hingga berbusa.",
+      "Panaskan minyak agak banyak di wajan cekung dengan api sedang cenderung kecil.",
+      "Tuangkan adonan telur secara merata ke dalam wajan panas.",
+      "Tutup wajan sebentar agar bagian atas telur mulai mengeras dan matang merata.",
+      "Balik perlahan dan goreng hingga kedua sisi matang tebal berwarna kecokelatan gurih."
+    ],
+    "source": "Koleksi Masakan Minang"
+  },
+  {
+    "id": 14,
+    "title": "Telur Ceplok Masak Kecap Gurih",
+    "category": "Telur",
+    "image": "https://images.unsplash.com/photo-1582169296194-e4d644c48063?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 12,
+    "difficulty": "Mudah",
+    "servings": 2,
+    "description": "Menu penyelamat tanggal tua yang lezat, telur mata sapi dimasak kuah kecap manis pedas beraroma bawang bombay.",
+    "ingredients": ["telur", "kecap", "bawang merah", "bawang putih", "cabai", "bawang bombay", "minyak"],
+    "ingredientDetails": [
+      "3 butir telur ayam",
+      "3 sendok makan kecap manis",
+      "3 siung bawang merah iris",
+      "2 siung bawang putih iris",
+      "1/4 buah bawang bombay iris",
+      "4 buah cabai rawit iris",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Goreng telur ceplok satu persatu hingga tingkat kematangan yang diinginkan, sisihkan.",
+      "Tumis bawang merah, bawang putih, bawang bombay, dan cabai rawit hingga harum layu.",
+      "Tuang kecap manis dan 50 ml air, beri sedikit garam dan merica bubuk.",
+      "Masukkan telur ceplok ke dalam kuah kecap yang sedang mendidih.",
+      "Masak selama 1 menit sambil siramkan kuah kecap ke atas telur hingga meresap."
+    ],
+    "source": "Resep Praktis Anak Kost"
+  },
+  {
+    "id": 15,
+    "title": "Bakso Balado Pedas Manis",
+    "category": "Bakso",
+    "image": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Bakso sapi kenyal dibelah mekar lalu ditumis bersama sambal balado merah harum pedas nikmat.",
+    "ingredients": ["bakso", "cabai", "bawang merah", "bawang putih", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "15 butir bakso sapi, kerat silang ujungnya",
+      "8 buah cabai merah keriting",
+      "5 buah cabai rawit merah",
+      "5 butir bawang merah",
+      "3 siung bawang putih",
+      "1/2 sendok teh garam",
+      "Minyak goreng secukupnya"
+    ],
+    "steps": [
+      "Goreng bakso sebentar dalam minyak panas hingga merekah dan permukaannya berkulit, tiriskan.",
+      "Haluskan cabai merah, cabai rawit, bawang merah, dan bawang putih.",
+      "Tumis bumbu balado halus hingga matang harum berminyak.",
+      "Tambahkan garam, sedikit gula, dan 2 sendok makan air.",
+      "Masukkan bakso yang sudah mekar, aduk cepat hingga semua bakso terlumuri bumbu balado."
+    ],
+    "source": "Kreasi Jajanan Nusantara"
+  },
+  {
+    "id": 16,
+    "title": "Tumis Bakso Sosis Sayuran",
+    "category": "Bakso",
+    "image": "https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 15,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Tumis cepat potongan bakso kenyal dengan bumbu bawang putih gurih dan kecap saus tiram.",
+    "ingredients": ["bakso", "bawang putih", "bawang merah", "cabai", "kecap", "saus tiram", "minyak"],
+    "ingredientDetails": [
+      "12 butir bakso sapi iris bulat",
+      "3 siung bawang putih cincang",
+      "3 butir bawang merah iris",
+      "3 buah cabai merah keriting iris serong",
+      "2 sendok makan kecap manis",
+      "1 sendok makan saus tiram",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Panaskan minyak di wajan, tumis bawang putih dan bawang merah hingga harum kekuningan.",
+      "Masukkan irisan cabai merah dan irisan bakso, tumis dengan api besar.",
+      "Tambahkan saus tiram, kecap manis, dan sedikit lada bubuk.",
+      "Tuangkan 30 ml air agar bumbu meresap ke dalam bakso.",
+      "Aduk hingga kuah mengering dan bakso terkaramelisasi lezat."
+    ],
+    "source": "Menu Cepat Saji Rumah"
+  },
+  {
+    "id": 17,
+    "title": "Sup Bakso Kuah Bening Kaldu Gurih",
+    "category": "Bakso",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Kuah kaldu bakso hangat bening kaya aroma bawang putih goreng dan daun bawang seledri segar.",
+    "ingredients": ["bakso", "bawang putih", "daun bawang", "seledri", "garam", "merica"],
+    "ingredientDetails": [
+      "15 butir bakso sapi",
+      "4 siung bawang putih geprek cincang",
+      "2 batang daun bawang iris",
+      "2 batang seledri iris",
+      "1 sendok teh garam",
+      "1/2 sendok teh merica bubuk",
+      "800 ml air kaldu / air bersih"
+    ],
+    "steps": [
+      "Goreng cincangan bawang putih dengan sedikit minyak hingga keemasan, sisihkan separuh untuk taburan.",
+      "Didihkan air di panci, masukkan bawang putih tumis, garam, dan merica bubuk.",
+      "Masukkan butiran bakso sapi, masak hingga bakso mengapung tanda sudah matang panas.",
+      "Masukkan irisan daun bawang dan seledri sesaat sebelum mematikan kompor.",
+      "Sajikan kuah sup bakso hangat dengan taburan bawang putih goreng renyah."
+    ],
+    "source": "Kuliner Bakso Kuah Nusantara"
+  },
+  {
+    "id": 18,
+    "title": "Mie Goreng Jawa Spesial",
+    "category": "Mie",
+    "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 2,
+    "description": "Mie kuning kenyal dimasak dengan bumbu ulek bawang putih kemiri, kecap manis legit, telur, dan irisan bakso.",
+    "ingredients": ["mie", "telur", "bakso", "bawang putih", "bawang merah", "kecap", "kol", "daun bawang", "minyak"],
+    "ingredientDetails": [
+      "1 bungkus mie telur rebus tiriskan",
+      "1 butir telur ayam",
+      "5 butir bakso iris",
+      "3 siung bawang putih cincang",
+      "3 butir bawang merah cincang",
+      "3 sendok makan kecap manis",
+      "50 gram sayur kol iris",
+      "1 batang daun bawang iris"
+    ],
+    "steps": [
+      "Lumuri mie yang sudah direbus dengan 1 sendok makan minyak dan 2 sendok makan kecap manis agar tidak menempel.",
+      "Tumis bawang putih dan bawang merah hingga wangi di wajan panas.",
+      "Pecahkan telur, buat orak-arik cepat, lalu masukkan irisan bakso dan sayur kol.",
+      "Masukkan mie, tambahkan sisa kecap manis, garam, dan merica.",
+      "Aduk cepat dengan api besar hingga bumbu menyatu sempurna dan sayuran layu segar."
+    ],
+    "source": "Keluarga Masak Jawa"
+  },
+  {
+    "id": 19,
+    "title": "Bihun Goreng Kampung",
+    "category": "Mie",
+    "image": "https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 18,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Bihun beras lembut ditumis dengan telur orak-arik, sayuran renyah, dan kecap gurih wangi.",
+    "ingredients": ["mie", "telur", "bawang putih", "bawang merah", "kecap", "wortel", "daun bawang", "minyak"],
+    "ingredientDetails": [
+      "1 keping bihun beras seduh air hangat",
+      "2 butir telur ayam",
+      "3 siung bawang putih cincang",
+      "4 butir bawang merah cincang",
+      "2 sendok makan kecap manis",
+      "1 buah wortel potong korek api",
+      "1 batang daun bawang iris",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Tiriskan bihun yang sudah lembut, campur sedikit kecap dan minyak agar tidak lengket.",
+      "Tumis bawang putih dan bawang merah hingga harum keemasan.",
+      "Masukkan telur, orak-arik kasar, kemudian masukkan potongan wortel.",
+      "Masukkan bihun dan irisan daun bawang, bumbui dengan garam, merica, dan kecap manis.",
+      "Aduk perlahan menggunakan spatula ganda sampai bihun matang merata tanpa patah-patah."
+    ],
+    "source": "Resep Masakan Rumahan"
+  },
+  {
+    "id": 20,
+    "title": "Tempe Orek Manis Pedas Basah",
+    "category": "Tempe",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 15,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Potongan tempe goreng empuk dimasak saus kecap manis pedas berpadu cabai dan lengkuas aromatik.",
+    "ingredients": ["tempe", "kecap", "cabai", "bawang merah", "bawang putih", "lengkuas", "daun salam", "minyak"],
+    "ingredientDetails": [
+      "1 papan tempe kedelai potong dadu / korek",
+      "4 sendok makan kecap manis",
+      "5 buah cabai merah iris serong",
+      "4 butir bawang merah iris",
+      "2 siung bawang putih iris",
+      "2 cm lengkuas memarkan",
+      "2 lembar daun salam",
+      "Minyak goreng"
+    ],
+    "steps": [
+      "Goreng tempe setengah matang agar tekstur dalamnya tetap empuk lembut, tiriskan.",
+      "Tumis bawang merah, bawang putih, cabai, lengkuas, dan daun salam sampai harum layu.",
+      "Tambahkan kecap manis, 50 ml air, dan sejumput garam.",
+      "Masukkan tempe goreng, aduk terus dengan api sedang.",
+      "Masak hingga air menyusut dan saus kecap meresap lengket berkilau ke permukaan tempe."
+    ],
+    "source": "Lauk Warteg Populer"
+  },
+  {
+    "id": 21,
+    "title": "Tempe Goreng Tepung Daun Bawang",
+    "category": "Tempe",
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 15,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Irisan tempe berbalut adonan tepung gurih beraroma ketumbar dan potongan daun bawang segar renyah.",
+    "ingredients": ["tempe", "daun bawang", "bawang putih", "ketumbar", "garam", "minyak"],
+    "ingredientDetails": [
+      "1 papan tempe iris tipis lebar",
+      "2 batang daun bawang iris halus",
+      "3 siung bawang putih haluskan",
+      "1 sendok teh ketumbar bubuk",
+      "5 sendok makan tepung terigu",
+      "1 sendok teh garam",
+      "Minyak untuk menggoreng"
+    ],
+    "steps": [
+      "Campur tepung terigu, bumbu halus bawang putih ketumbar, garam, dan air hingga menjadi adonan kental sedang.",
+      "Masukkan irisan daun bawang ke dalam adonan tepung.",
+      "Celupkan irisan tempe satu per satu ke dalam adonan hingga terbalut rata.",
+      "Goreng dalam minyak panas sedang sampai matang kekuningan dan pinggirannya renyah gurih.",
+      "Tiriskan dan sajikan hangat bersama cabai rawit hijau segar."
+    ],
+    "source": "Gorengan Khas Tradisional"
+  },
+  {
+    "id": 22,
+    "title": "Tahu Balado Pedas Gurih",
+    "category": "Tahu",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Tahu putih goreng berkulit renyah dimasak sambal balado merah segar yang nikmat disantap dengan nasi putih.",
+    "ingredients": ["tahu", "cabai", "bawang merah", "bawang putih", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "5 buah tahu putih potong dadu",
+      "8 buah cabai merah keriting",
+      "4 butir bawang merah",
+      "2 siung bawang putih",
+      "1 buah tomat",
+      "1/2 sendok teh garam",
+      "Minyak goreng"
+    ],
+    "steps": [
+      "Goreng potongan tahu putih dalam minyak panas hingga berkulit renyah keemasan, tiriskan.",
+      "Ulek kasar cabai merah, bawang merah, bawang putih, dan tomat.",
+      "Tumis bumbu balado dengan 2 sendok makan minyak hingga matang harum tidak berbau langu.",
+      "Beri garam dan sedikit gula pasir, masukkan tahu goreng.",
+      "Aduk cepat sampai seluruh potongan tahu terselimuti sambal balado secara merata."
+    ],
+    "source": "Menu Harian Keluarga"
+  },
+  {
+    "id": 23,
+    "title": "Tahu Tempe Bacem Manis Gurih",
+    "category": "Tahu",
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 35,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Tahu dan tempe yang diungkep bumbu ketumbar gula merah hingga meresap ke dalam lalu digoreng sebentar.",
+    "ingredients": ["tahu", "tempe", "kecap", "bawang merah", "bawang putih", "ketumbar", "lengkuas", "daun salam"],
+    "ingredientDetails": [
+      "1 papan tempe potong tebal",
+      "4 buah tahu putih potong segitiga",
+      "3 sendok makan kecap manis",
+      "5 butir bawang merah haluskan",
+      "3 siung bawang putih haluskan",
+      "1 sendok makan ketumbar bubuk",
+      "2 lembar daun salam",
+      "2 cm lengkuas"
+    ],
+    "steps": [
+      "Susun tahu dan tempe di dasar panci atau wajan.",
+      "Masukkan bumbu halus, daun salam, lengkuas, kecap manis, dan 500 ml air.",
+      "Masak dengan api kecil hingga air rebusan menyusut hampir habis dan bumbu meresap cokelat pekat.",
+      "Tiriskan tahu dan tempe bacem.",
+      "Goreng sebentar saja dalam minyak panas agar permukaannya terkaramelisasi harum."
+    ],
+    "source": "Kuliner Tradisional Jogja"
+  },
+  {
+    "id": 24,
+    "title": "Udang Balado Petai Gurih",
+    "category": "Udang",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Udang segar manis dimasak bumbu balado merah pedas menggoda, cocok untuk jamuan makan siang istimewa.",
+    "ingredients": ["udang", "cabai", "bawang merah", "bawang putih", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "350 gram udang segar kupas sisakan ekor",
+      "10 buah cabai merah",
+      "5 butir bawang merah",
+      "3 siung bawang putih",
+      "1 buah tomat",
+      "1/2 sendok teh garam",
+      "3 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Bersihkan udang, buang kotoran punggungnya, lumuri sedikit garam dan jeruk nipis.",
+      "Goreng udang sebentar selama 1-2 menit hingga berubah warna kemerahan cerah, angkat.",
+      "Tumis bumbu halus balado hingga harum semerbak dan matang berminyak.",
+      "Bumbui dengan garam dan sedikit gula pasir.",
+      "Masukkan udang goreng, aduk cepat selama 1 menit hingga bumbu membalut udang dengan sempurna."
+    ],
+    "source": "Resep Seafood Nusantara"
+  },
+  {
+    "id": 25,
+    "title": "Udang Asam Manis Praktis",
+    "category": "Udang",
+    "image": "https://images.unsplash.com/photo-1559742811-822873691df8?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Saus asam manis kental dengan potongan tomat, bawang bombay, dan udang renyah yang disukai anak-anak.",
+    "ingredients": ["udang", "bawang putih", "bawang bombay", "tomat", "cabai", "saus tiram", "minyak"],
+    "ingredientDetails": [
+      "300 gram udang segar kupas",
+      "3 siung bawang putih cincang",
+      "1/2 buah bawang bombay iris memanjang",
+      "1 buah tomat potong dadu",
+      "3 sendok makan saus tomat / saus sambal",
+      "1 sendok makan saus tiram",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Tumis bawang putih dan bawang bombay hingga layu dan mengeluarkan aroma sedap.",
+      "Masukkan udang, masak hingga warna udang berubah menjadi merah oranye segar.",
+      "Masukkan saus tomat, saus tiram, potongan tomat segar, dan sedikit air.",
+      "Bumbui dengan garam dan sedikit gula untuk keseimbangan rasa asam manis.",
+      "Masak hingga saus mengental dan menyelimuti udang, angkat."
+    ],
+    "source": "Dapur Resto Oriental"
+  },
+  {
+    "id": 26,
+    "title": "Kentang Balado Mustofa Kering",
+    "category": "Kentang",
+    "image": "https://images.unsplash.com/photo-1518013034458-30d085657538?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 35,
+    "difficulty": "Sedang",
+    "servings": 4,
+    "description": "Irisan kentang korek api yang digoreng garing renyah lalu diaduk bersama karamel bumbu balado pedas manis.",
+    "ingredients": ["kentang", "cabai", "bawang merah", "bawang putih", "garam", "minyak"],
+    "ingredientDetails": [
+      "500 gram kentang kupas potong korek api halus",
+      "8 buah cabai merah",
+      "4 butir bawang merah",
+      "2 siung bawang putih",
+      "1 sendok makan gula pasir",
+      "1/2 sendok teh garam",
+      "Minyak goreng banyak"
+    ],
+    "steps": [
+      "Rendam irisan kentang dalam air garam selama 15 menit, cuci hingga air bilasan bening, tiriskan sampai kering.",
+      "Goreng kentang dalam minyak panas banyak hingga kering garing keemasan, tiriskan sempurna.",
+      "Haluskan cabai, bawang merah, dan bawang putih.",
+      "Tumis bumbu halus dengan sedikit minyak, masukkan gula pasir dan garam, masak hingga bumbu mengental seperti karamel.",
+      "Kecilkan api kompor, masukkan kentang goreng kering, aduk cepat dan rata hingga seluruh kentang berbalut bumbu."
+    ],
+    "source": "Lauk Awet Khas Sunda"
+  },
+  {
+    "id": 27,
+    "title": "Sambal Goreng Kentang Hati",
+    "category": "Kentang",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 30,
+    "difficulty": "Sedang",
+    "servings": 4,
+    "description": "Potongan kentang dadu goreng yang dimasak santan kental berbumbu cabai merah pedas gurih harum daun salam.",
+    "ingredients": ["kentang", "cabai", "bawang merah", "bawang putih", "santan", "daun salam", "lengkuas", "minyak"],
+    "ingredientDetails": [
+      "400 gram kentang kupas potong dadu",
+      "8 buah cabai merah keriting",
+      "5 butir bawang merah",
+      "3 siung bawang putih",
+      "100 ml santan kental",
+      "2 lembar daun salam",
+      "2 cm lengkuas memarkan",
+      "Minyak goreng"
+    ],
+    "steps": [
+      "Goreng kentang dadu dalam minyak panas hingga matang dan berkulit luarnya, tiriskan.",
+      "Haluskan cabai merah, bawang merah, dan bawang putih.",
+      "Tumis bumbu halus bersama daun salam dan lengkuas hingga harum berminyak.",
+      "Tuangkan santan, aduk perlahan agar santan tidak pecah hingga kuah mengental.",
+      "Masukkan kentang goreng, aduk rata dengan api kecil hingga kuah bumbu meresap ke dalam kentang."
+    ],
+    "source": "Sajian Hari Raya Tradisional"
+  },
+  {
+    "id": 28,
+    "title": "Perkedel Kentang Daging Lembut",
+    "category": "Kentang",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 25,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Olahan kentang goreng tumbuk halus berpadu bumbu bawang putih pala harum, dibalut telur lalu digoreng keemasan.",
+    "ingredients": ["kentang", "telur", "bawang putih", "bawang merah", "seledri", "merica", "garam", "minyak"],
+    "ingredientDetails": [
+      "500 gram kentang kupas potong tebal",
+      "1 butir telur ayam kocok lepas untuk celupan",
+      "3 siung bawang putih goreng haluskan",
+      "4 butir bawang merah iris goreng",
+      "1 batang daun seledri cincang halus",
+      "1/2 sendok teh merica bubuk",
+      "1/2 sendok teh garam",
+      "Minyak untuk menggoreng"
+    ],
+    "steps": [
+      "Goreng potongan kentang hingga matang empuk, tiriskan lalu tumbuk selagi masih hangat hingga lembut.",
+      "Campurkan kentang halus dengan bawang putih goreng halus, bawang merah goreng, seledri cincang, merica, dan garam.",
+      "Bentuk adonan menjadi bulatan pipih padat sesuai selera.",
+      "Celupkan perkedel ke dalam kocokan telur hingga terlapisi rata.",
+      "Goreng dalam minyak panas sedang hingga berwarna kuning keemasan cantik, jangan sering dibalik agar tidak hancur."
+    ],
+    "source": "Pendamping Sup Tradisional"
+  },
+  {
+    "id": 29,
+    "title": "Tumis Kangkung Terasi Pedas",
+    "category": "Sayuran",
+    "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 10,
+    "difficulty": "Mudah",
+    "servings": 2,
+    "description": "Sayur kangkung hijau segar dimasak dengan api besar kilat berpadu aroma terasi bakar dan cabai rawit pedas mantap.",
+    "ingredients": ["kangkung", "cabai", "bawang merah", "bawang putih", "tomat", "garam", "minyak"],
+    "ingredientDetails": [
+      "2 ikat kangkung petik segar",
+      "5 buah cabai rawit merah iris",
+      "4 butir bawang merah iris",
+      "2 siung bawang putih cincang",
+      "1/2 buah tomat iris",
+      "1/2 sendok teh garam",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Cuci bersih kangkung yang sudah dipetik, tiriskan.",
+      "Panaskan minyak di wajan dengan api besar.",
+      "Tumis bawang putih, bawang merah, cabai, dan potongan tomat hingga wangi semerbak.",
+      "Masukkan sayur kangkung sekaligus, aduk cepat dengan spatula.",
+      "Beri garam dan sedikit air, masak hanya 2 menit agar kangkung tetap renyah segar dan berwarna hijau cerah."
+    ],
+    "source": "Masakan Rumahan Praktis"
+  },
+  {
+    "id": 30,
+    "title": "Sayur Sop Bening Hangat Sehat",
+    "category": "Sayuran",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Sayur berkuah bening kaya nutrisi berisi potongan wortel manis, kentang empuk, buncis, dan kol berbumbu bawang merica gurih.",
+    "ingredients": ["wortel", "kentang", "kol", "buncis", "bawang putih", "bawang merah", "daun bawang", "seledri", "garam", "merica"],
+    "ingredientDetails": [
+      "2 buah wortel iris bulat",
+      "1 buah kentang potong dadu",
+      "5 lembar kol potong kotak",
+      "5 batang buncis potong 3 cm",
+      "3 siung bawang putih geprek",
+      "3 butir bawang merah iris",
+      "1 batang daun bawang dan seledri",
+      "1 sendok teh garam dan lada bubuk"
+    ],
+    "steps": [
+      "Didihkan 1 liter air di dalam panci.",
+      "Tumis bawang putih dan bawang merah sebentar hingga wangi, lalu masukkan ke dalam air mendidih.",
+      "Masukkan sayuran yang keras terlebih dahulu: kentang dan wortel, rebus selama 5 menit.",
+      "Masukkan buncis dan kol, bumbui dengan garam dan merica bubuk.",
+      "Taburkan irisan daun bawang dan seledri, masak 2 menit lagi hingga semua sayur empuk segar lalu angkat."
+    ],
+    "source": "Menu Sehat Keluarga Bahagia"
+  },
+  {
+    "id": 31,
+    "title": "Sup Ayam Jagung Manis Bening",
+    "category": "Sup",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 30,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Sup ayam hangat berpadu manisnya bulir jagung segar dan kuah kaldu rempah jahe yang menghangatkan tubuh.",
+    "ingredients": ["ayam", "jagung", "wortel", "bawang putih", "bawang merah", "daun bawang", "seledri", "garam", "merica"],
+    "ingredientDetails": [
+      "300 gram daging ayam fillet potong dadu",
+      "1 buah jagung manis serut",
+      "1 buah wortel iris bulat",
+      "3 siung bawang putih cincang",
+      "3 butir bawang merah iris",
+      "1 batang daun bawang iris",
+      "1 batang seledri",
+      "1 sendok teh garam dan merica"
+    ],
+    "steps": [
+      "Rebus potongan ayam dengan 900 ml air hingga menghasilkan kaldu ayam bening.",
+      "Tumis bawang putih dan bawang merah hingga harum kekuningan, masukkan ke panci kaldu.",
+      "Masukkan serutan jagung manis dan irisan wortel ke dalam sup ayam.",
+      "Tambahkan garam dan merica bubuk, masak hingga sayuran empuk dan manis kaldu terasa pas.",
+      "Taburkan daun bawang dan seledri sesaat sebelum dihidangkan selagi panas."
+    ],
+    "source": "Resep Tradisi Penenang Jiwa"
+  },
+  {
+    "id": 32,
+    "title": "Rendang Daging Sapi Sederhana",
+    "category": "Daging",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 60,
+    "difficulty": "Sedang",
+    "servings": 4,
+    "description": "Potongan daging sapi empuk dimasak perlahan bersama santan dan rempah khas Padang hingga bumbu meresap hitam kecokelatan.",
+    "ingredients": ["daging sapi", "santan", "cabai", "bawang merah", "bawang putih", "lengkuas", "serai", "daun kunyit", "daun jeruk"],
+    "ingredientDetails": [
+      "500 gram daging sapi potong lawan serat",
+      "500 ml santan kental dari kelapa asli",
+      "12 buah cabai merah keriting",
+      "8 butir bawang merah",
+      "4 siung bawang putih",
+      "3 cm lengkuas memarkan",
+      "1 batang serai geprek",
+      "3 lembar daun jeruk wangi"
+    ],
+    "steps": [
+      "Haluskan cabai merah, bawang merah, dan bawang putih.",
+      "Rebus santan bersama bumbu halus, lengkuas, serai, dan daun jeruk sambil diaduk perlahan agar santan tidak pecah.",
+      "Setelah santan mengeluarkan minyak aromatik, masukkan potongan daging sapi.",
+      "Kecilkan api kompor, masak perlahan sambil sesekali diaduk agar bagian bawah wajan tidak gosong.",
+      "Masak terus hingga santan mengering, bumbu berubah warna cokelat gelap kehitaman dan daging empuk meresap."
+    ],
+    "source": "Kuliner Kebanggaan Minangkabau"
+  },
+  {
+    "id": 33,
+    "title": "Semur Daging Sapi Kentang Manis",
+    "category": "Daging",
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 45,
+    "difficulty": "Sedang",
+    "servings": 4,
+    "description": "Daging sapi empuk berpadu potongan kentang dalam kuah semur kecap berempah pala dan cengkeh yang manis gurih menenangkan.",
+    "ingredients": ["daging sapi", "kentang", "kecap", "bawang merah", "bawang putih", "tomat", "merica", "minyak"],
+    "ingredientDetails": [
+      "400 gram daging sapi potong dadu",
+      "2 buah kentang potong dadu besar goreng sebentar",
+      "5 sendok makan kecap manis",
+      "5 butir bawang merah iris",
+      "3 siung bawang putih cincang",
+      "1 buah tomat iris",
+      "1/2 sendok teh bubuk pala dan merica",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Tumis bawang merah dan bawang putih hingga harum layu di wajan.",
+      "Masukkan potongan daging sapi, aduk hingga daging berubah warna dan sarinya keluar.",
+      "Tambahkan kecap manis, irisan tomat, pala bubuk, dan merica.",
+      "Tuang 600 ml air, tutup wajan dan masak dengan api kecil hingga daging empuk.",
+      "Masukkan kentang goreng, masak lagi 10 menit hingga kuah semur mengental sedap."
+    ],
+    "source": "Resep Warisan Nusantara"
+  },
+  {
+    "id": 34,
+    "title": "Tumis Buncis Jagung Manis Bawang",
+    "category": "Sayuran",
+    "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 12,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Kombinasi buncis segar yang renyah dan pipilan jagung manis gurih dengan tumisan bawang putih simpel.",
+    "ingredients": ["buncis", "jagung", "bawang putih", "bawang merah", "cabai", "garam", "minyak"],
+    "ingredientDetails": [
+      "150 gram buncis iris serong",
+      "1 buah jagung manis pipil",
+      "3 siung bawang putih cincang",
+      "3 butir bawang merah iris",
+      "2 buah cabai merah iris serong",
+      "1/2 sendok teh garam",
+      "2 sendok makan minyak goreng"
+    ],
+    "steps": [
+      "Panaskan minyak di wajan, tumis bawang putih, bawang merah, dan cabai merah hingga wangi.",
+      "Masukkan pipilan jagung manis dan sedikit air, masak selama 2 menit hingga jagung mulai matang.",
+      "Masukkan irisan buncis, bumbui dengan garam dan sedikit merica.",
+      "Tumis cepat dengan api besar selama 2-3 menit agar buncis tetap renyah kehijauan.",
+      "Angkat dan sajikan selagi segar dan hangat."
+    ],
+    "source": "Resep Menu Sehari-hari"
+  },
+  {
+    "id": 35,
+    "title": "Sayur Asem Segar Khas Sunda",
+    "category": "Sayuran",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 25,
+    "difficulty": "Mudah",
+    "servings": 4,
+    "description": "Kuah asam segar kaya cita rasa dengan kombinasi jagung manis, kacang panjang, labu siam, dan aroma lengkuas daun salam.",
+    "ingredients": ["jagung", "bawang merah", "bawang putih", "cabai", "lengkuas", "daun salam", "garam"],
+    "ingredientDetails": [
+      "1 buah jagung manis potong-potong",
+      "5 butir bawang merah iris",
+      "2 siung bawang putih iris",
+      "3 buah cabai merah keriting potong",
+      "2 cm lengkuas geprek",
+      "2 lembar daun salam",
+      "1 sendok makan air asam jawa",
+      "1 sendok teh garam dan gula secukupnya"
+    ],
+    "steps": [
+      "Didihkan 1 liter air dalam panci bersama irisan bawang merah, bawang putih, lengkuas, dan daun salam.",
+      "Masukkan potongan jagung manis, masak hingga jagung empuk manis.",
+      "Tambahkan air asam jawa, garam, gula, dan potongan cabai merah.",
+      "Masak dengan api sedang selama 5 menit hingga rasa asam manis gurih berpadu seimbang.",
+      "Sajikan kuah sayur asem yang menyegarkan dahaga."
+    ],
+    "source": "Kuliner Tradisional Parahyangan"
+  },
+  {
+    "id": 36,
+    "title": "Capcay Goreng Rumahan Lengkap",
+    "category": "Sayuran",
+    "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+    "timeMinutes": 20,
+    "difficulty": "Mudah",
+    "servings": 3,
+    "description": "Tumisan aneka sayuran warna-warni berpadu bakso gurih dengan saus kental aroma bawang putih dan saus tiram.",
+    "ingredients": ["wortel", "kol", "bakso", "bawang putih", "bawang bombay", "saus tiram", "daun bawang", "minyak"],
+    "ingredientDetails": [
+      "1 buah wortel iris serong",
+      "4 lembar kol potong-potong",
+      "6 butir bakso sapi iris bulat",
+      "3 siung bawang putih cincang",
+      "1/2 buah bawang bombay iris",
+      "1 sendok makan saus tiram",
+      "1 batang daun bawang iris",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Tumis bawang putih dan bawang bombay hingga harum kekuningan.",
+      "Masukkan irisan bakso sapi, tumis sebentar.",
+      "Masukkan wortel dan 50 ml air, masak sebentar hingga wortel mulai empuk.",
+      "Masukkan potongan kol, daun bawang, saus tiram, garam, dan merica bubuk.",
+      "Aduk cepat dengan api besar hingga sayur matang renyah dan bumbu meresap."
+    ],
+    "source": "Dapur Keluarga Indonesia"
+  }
+]
